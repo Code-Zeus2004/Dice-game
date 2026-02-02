@@ -39,3 +39,13 @@ footer {
   font-family: 'Indie Flower', cursive;
 
 }
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1.5rem;
+  background-color: #4ECCA3;
+  color: #232931;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+} 

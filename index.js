@@ -1,3 +1,5 @@
+
+function Roll(){
 var randomNumber1 = Math.floor(Math.random() * 6) + 1; 
 var randomDiceImage = "dice" + randomNumber1 + ".png";
 var randomImageSource = "images/" + randomDiceImage;
@@ -16,6 +18,7 @@ var randomImageSource3 = "images/" + randomDiceImage3;
 var image3 = document.querySelectorAll("img")[2];
 image3.setAttribute("src", randomImageSource3);
 
+
 if(randomNumber1 > randomNumber2 && randomNumber1 > randomNumber3){
     document.querySelector("h1").innerHTML = " Player 1 Wins!";
 }
@@ -28,3 +31,7 @@ else if(randomNumber3 > randomNumber1 && randomNumber3 > randomNumber2){
 else{
     document.querySelector("h1").innerHTML = "Draw!";
 }           
+
+    
+}
+
